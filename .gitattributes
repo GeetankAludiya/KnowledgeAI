@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+data/sample/* -text whitespace=cr-at-eol
+data/evaluation/questions.jsonl -text whitespace=cr-at-eol

@@ -1,0 +1,48 @@
+[project]
+name = "knowledgeai"
+version = "1.0.0"
+description = "Local document research with hybrid retrieval and cited answers"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+ "fastapi>=0.120,<1",
+ "uvicorn>=0.38,<1",
+ "python-multipart>=0.0.20",
+ "pydantic>=2.11,<3",
+ "python-dotenv>=1.1",
+ "httpx>=0.28,<1",
+ "numpy>=2.2,<3",
+ "langgraph>=1.0,<2",
+ "langgraph-checkpoint-sqlite>=3,<4",
+ "langchain-core>=1,<2",
+ "langchain-ollama>=1,<2",
+ "langsmith>=0.4,<1",
+ "python-docx>=1.2,<2",
+ "openpyxl>=3.1,<4",
+ "pypdf>=6,<8",
+ "beautifulsoup4>=4.13,<5",
+ "defusedxml>=0.7",
+ "regex>=2025.7",
+ "urllib3>=2.5,<3",
+ "sqlalchemy>=2,<3",
+ "certifi>=2025.8",
+]
+
+[project.optional-dependencies]
+postgres = [
+    "psycopg[binary]>=3.2,<4",
+]
+[dependency-groups]
+dev = ["pytest>=8,<10","ruff>=0.14,<1","playwright>=1.55,<2","reportlab>=4,<6"]
+[tool.uv]
+package = false
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+pythonpath = [".","backend"]
+markers = ["live: requires live local Ollama models"]
+[tool.ruff]
+target-version = "py312"
+line-length = 105
+include = ["backend/**/*.py", "scripts/*.py"]
+[tool.ruff.lint]
+select = ["E4","E7","E9","F","I","B"]
+ignore = ["B008"]

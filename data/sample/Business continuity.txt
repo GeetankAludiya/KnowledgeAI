@@ -1,0 +1,9 @@
+Northstar Works · Fictional sample · Business continuity
+
+What is the recovery time objective for Frostline? 4 hours.
+What is the recovery point objective? 15 minutes.
+Where is the disaster recovery site? Hyderabad.
+How often are continuity exercises conducted? Twice a year.
+Who declares a continuity event? Incident commander.
+Which channel carries recovery updates? Status Harbor.
+How long are encrypted backup snapshots kept? 35 days.

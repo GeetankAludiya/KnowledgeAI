@@ -1,0 +1,12 @@
+{
+  "title": "Northstar Works · Fictional sample · IT service desk",
+  "entries": {
+    "Which portal accepts IT tickets?": "Beacon Desk",
+    "What is the IT help desk extension?": "4200",
+    "How quickly must IT acknowledge a P1 incident?": "15 minutes",
+    "When does routine IT maintenance occur?": "Sunday from 2 AM to 4 AM IST",
+    "Which VPN client is approved?": "Lighthouse Connect",
+    "How often are staff laptops replaced?": "Every 4 years",
+    "Who approves elevated workstation access?": "IT operations lead"
+  }
+}
