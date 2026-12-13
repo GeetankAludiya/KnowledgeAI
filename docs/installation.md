@@ -49,7 +49,7 @@ npm ci
 npm run dev
 ```
 
-The frontend proxies /api to the backend. No paid API key is required. For Linux or macOS use the equivalent .venv/bin/python and npm commands. The default developer workflow runs one worker.
+If your checkout contains a portable Node runtime, dot-source scripts/common.ps1 in the frontend terminal before changing directories so npm.cmd is on PATH. The frontend proxies /api to the backend. No paid API key is required. For Linux or macOS use the equivalent .venv/bin/python and npm commands. The default developer workflow runs one worker.
 
 ## Optional Docker
 

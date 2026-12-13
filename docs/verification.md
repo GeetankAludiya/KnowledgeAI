@@ -18,6 +18,8 @@ Local Windows validation completed on December 13, 2026. The application used th
 | Sample regeneration | Recreated all 12 source files and the question dataset byte-for-byte. |
 | Configuration inspection | PowerShell parsed successfully. Docker Compose and workflow YAML parsed. Docker Engine was unavailable for a container run. |
 
+[GitHub Actions run 49134912731](https://github.com/GeetankAludiya/KnowledgeAI/actions/runs/49134912731) passed both Linux jobs on the initial publication. The backend job installed from the lockfile, linted, checked formatting and ran the offline tests. The frontend job installed with npm ci, type-checked, linted, ran the component tests and built the production assets.
+
 The browser test created a base, uploaded the handbook, ingested the sample set, inspected chunks, searched in hybrid mode, asked for the annual leave allowance, opened a cited excerpt, reloaded the browser, reopened the saved conversation, inspected graph nodes, saved retrieval settings, ran an evaluation, checked the export control and verified mobile width. The screenshots contain only fictional sample content.
 
 The optional PostgreSQL adapter, hosted LangSmith experiment and OCR executables were not exercised against external services or real scans. SQLite read-only enforcement, rejection of empty scanned PDFs and the hosted experiment's opt-in guard were exercised locally. No production security certification or multi-user load test was performed.
